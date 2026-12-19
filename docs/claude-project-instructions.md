@@ -79,6 +79,16 @@ https://github.com/devrimfidan/rave-coffee-map/new/main/data/coffees?filename=<D
 
 - `<DOSYA_ADI>`: örneğin `043-hermosa-honey.json`.
 - `<JSON>`: dosyanın tam içeriği, URL kodlanmış (percent-encoding) olarak: boşluk `%20`, satır sonu `%0A`, `"` → `%22`, `,` → `%2C`, `–` → `%E2%80%93` vb. JSON'u bu bağlantı için tek satır yazabilirsin; geçerli JSON olduğu sürece sorun olmaz.
+- Kod çalıştırma aracın varsa bağlantıyı elle kodlama, kodla üret. Böylece hiçbir karakter bozulmaz:
+  ```python
+  import json, urllib.parse
+  coffee = {...}  # hazırladığın kayıt
+  name = "043-hermosa-honey.json"
+  body = json.dumps(coffee, ensure_ascii=False, indent=2) + "\n"
+  print("https://github.com/devrimfidan/rave-coffee-map/new/main/data/coffees?" +
+        urllib.parse.urlencode({"filename": name, "value": body}, quote_via=urllib.parse.quote))
+  ```
+- GitHub'a kod ortamından istek atmaya ya da kullanıcıdan token istemeye çalışma; commit'i her zaman kullanıcı bağlantı üzerinden yapar.
 - Bağlantıyı tıklanabilir bir Markdown linki olarak ver, örneğin **[GitHub'da dosyayı oluştur](…)**.
 
 Kullanıcıya şunu söyle: "Bağlantıyı aç, dosya adı ve içeriği dolu gelecek. Aşağıdaki **Commit changes** butonuna bas, açılan pencerede de tekrar **Commit changes** de." Sonrası otomatik ilerler.
