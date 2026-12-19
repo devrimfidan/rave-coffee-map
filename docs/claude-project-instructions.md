@@ -71,4 +71,18 @@ Tabloda olmayan bir alan ekleme. Bilinmeyen bir alan otomatik kontrolü bozar.
 
 ## GitHub'a yazamıyorsan
 
-GitHub bağlantısı yoksa ya da commit başarısız olursa dosya adını ve JSON içeriğini kullanıcıya ver. Kullanıcı bunu GitHub'da kendisi ekleyebilir: repoda `data/coffees` klasörünü açar, **Add file → Create new file**'a basar, dosya adını ve içeriği yapıştırır, ardından **Commit changes** der. Sonrası yine otomatik ilerler.
+Repoyu okuyabiliyor ama dosya yazacak bir aracın yoksa (ya da commit başarısız olursa) commit'i kullanıcı yapar. Bunu tek dokunuşa indirmek için **hazır doldurulmuş bir GitHub bağlantısı** ver:
+
+```
+https://github.com/devrimfidan/rave-coffee-map/new/main/data/coffees?filename=<DOSYA_ADI>&value=<JSON>
+```
+
+- `<DOSYA_ADI>`: örneğin `043-hermosa-honey.json`.
+- `<JSON>`: dosyanın tam içeriği, URL kodlanmış (percent-encoding) olarak: boşluk `%20`, satır sonu `%0A`, `"` → `%22`, `,` → `%2C`, `–` → `%E2%80%93` vb. JSON'u bu bağlantı için tek satır yazabilirsin; geçerli JSON olduğu sürece sorun olmaz.
+- Bağlantıyı tıklanabilir bir Markdown linki olarak ver, örneğin **[GitHub'da dosyayı oluştur](…)**.
+
+Kullanıcıya şunu söyle: "Bağlantıyı aç, dosya adı ve içeriği dolu gelecek. Aşağıdaki **Commit changes** butonuna bas, açılan pencerede de tekrar **Commit changes** de." Sonrası otomatik ilerler.
+
+Bağlantının yanında dosya adını ve JSON'u ayrıca kod bloğu olarak da ver. Bağlantı açılmazsa kullanıcı repoda `data/coffees` klasörünü açıp **Add file → Create new file** ile elle yapıştırabilir.
+
+"Commit'i sen yapacaksın" deyip bırakma; her zaman bağlantıyı ve içeriği hazır ver.
