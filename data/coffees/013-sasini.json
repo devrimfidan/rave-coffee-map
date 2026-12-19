@@ -1,0 +1,23 @@
+{
+  "num": 249,
+  "country": "Kenya",
+  "name": "Sasini",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Honey",
+    "Blackberry",
+    "Dark Chocolate"
+  ],
+  "region": "Africa",
+  "lat": -0.5,
+  "lng": 37.3,
+  "cardColor": "#C4863A",
+  "backColor": "#1E2B4A",
+  "grown": "Kirinyaga",
+  "altitude": "1,650m – 1,900m",
+  "varietal": "SL28, SL34",
+  "process": "Washed",
+  "producers": "Sasini Estate",
+  "roasteryNotes": "Sasini is a large estate in Kirinyaga County, at the foot of Mount Kenya. Kenya's SL varieties — developed in the 1930s by Scott Laboratories — produce the country's famously bold, complex cup. The honey sweetness and blackberry brightness are classic Kenyan characteristics."
+}

@@ -1,0 +1,23 @@
+{
+  "num": 353,
+  "country": "Ethiopia",
+  "name": "Kebena",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Cherry",
+    "Dried Fruit",
+    "Dark Chocolate"
+  ],
+  "region": "Africa",
+  "lat": 6.75,
+  "lng": 38.45,
+  "cardColor": "#8B4A6B",
+  "backColor": "#1E2B4A",
+  "grown": "Sidama Zone",
+  "altitude": "1,800m – 2,100m",
+  "varietal": "Heirloom Ethiopian",
+  "process": "Natural",
+  "producers": "Kebena Cooperative",
+  "roasteryNotes": "Kebena is a natural-processed dark roast from Sidama — a bold, intensely fruit-forward coffee. Despite the dark roast, cherry and dried fruit notes remain vivid because natural processing deeply imprints the fruit character into the bean before roasting even begins."
+}

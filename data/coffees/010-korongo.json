@@ -1,0 +1,22 @@
+{
+  "num": 263,
+  "country": "Tanzania",
+  "name": "Korongo",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Black Tea",
+    "Toffee"
+  ],
+  "region": "Africa",
+  "lat": -8.95,
+  "lng": 33.2,
+  "cardColor": "#C4863A",
+  "backColor": "#1E2B4A",
+  "grown": "Mbeya Region",
+  "altitude": "1,400m – 1,700m",
+  "varietal": "Bourbon",
+  "process": "Washed",
+  "producers": "Korongo Estate",
+  "roasteryNotes": "Korongo translates to 'crane' in Swahili — a nod to the wildlife-rich wetlands surrounding this estate. The black tea character is distinctive for a dark roast, preserved through careful temperature profiling. The toffee sweetness lingers long after the cup."
+}

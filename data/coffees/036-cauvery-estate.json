@@ -1,0 +1,23 @@
+{
+  "num": 355,
+  "country": "India",
+  "name": "Cauvery Estate",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Cocoa",
+    "Roasted Almond",
+    "Treacle"
+  ],
+  "region": "Asia",
+  "lat": 11.8,
+  "lng": 78.23,
+  "cardColor": "#7A8C4A",
+  "backColor": "#1E2B4A",
+  "grown": "Shevaroys, Tamil Nadu",
+  "altitude": "1,500m – 1,600m",
+  "varietal": "S795",
+  "process": "Washed",
+  "producers": "Ramesh Family",
+  "roasteryNotes": "This coffee is traditional in every aspect. Grown in the optimal conditions of the Sheravoy Hills, home to rich soils and high altitudes. The coffee cherries are processed using the washed method, encouraging a more classic and balanced flavour profile. While this coffee is roasted dark, you might notice a lighter bean colour. However, the flavour notes are typically dark. Think cocoa, roasted almonds, and a dark syrupy treacle."
+}

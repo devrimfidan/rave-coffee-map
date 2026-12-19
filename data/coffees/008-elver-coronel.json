@@ -1,0 +1,22 @@
+{
+  "num": 302,
+  "country": "Peru",
+  "name": "Elver Coronel",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Butterscotch",
+    "Vanilla"
+  ],
+  "region": "Americas",
+  "lat": -5.96,
+  "lng": -78.85,
+  "cardColor": "#5A8CC4",
+  "backColor": "#1E2B4A",
+  "grown": "Cajamarca",
+  "altitude": "1,700m – 2,000m",
+  "varietal": "Bourbon, Typica",
+  "process": "Washed",
+  "producers": "Elver Coronel",
+  "roasteryNotes": "Elver Coronel is a single-producer lot from the Cajamarca region of northern Peru. The butterscotch and vanilla come from the slow-drying natural sugars in the bean. A gentle, crowd-pleasing medium roast that excels as both filter and a milky espresso base."
+}

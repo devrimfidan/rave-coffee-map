@@ -1,0 +1,23 @@
+{
+  "num": 377,
+  "country": "Papua New Guinea",
+  "name": "Kongo",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Toffee",
+    "Black Cherry",
+    "Dark Chocolate"
+  ],
+  "region": "Asia",
+  "lat": -6.02,
+  "lng": 144.97,
+  "cardColor": "#A9B24A",
+  "backColor": "#1E2B4A",
+  "grown": "Simbu Province",
+  "altitude": "1,400m – 1,900m",
+  "varietal": "Arusha, Bourbon & Typica",
+  "process": "Washed",
+  "producers": "Smallholders",
+  "roasteryNotes": "Kongo Coffee is located in Simbu Province, the third largest province in Papua New Guinea. The company was established in 1999, supporting local smallholder farmers with coffee buying, processing, roasting and exporting, while also contributing to the wider community through numerous projects. Roasted to a more traditional, dark profile, this coffee has notes of dark chocolate and toffee sweetness, with a pleasant black cherry fruit flavour."
+}

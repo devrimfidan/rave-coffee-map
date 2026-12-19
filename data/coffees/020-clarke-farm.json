@@ -1,0 +1,23 @@
+{
+  "num": 316,
+  "country": "Uganda",
+  "name": "Clarke Farm",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Cassia",
+    "Black Cherry",
+    "Dark Chocolate"
+  ],
+  "region": "Africa",
+  "lat": 1.15,
+  "lng": 34.45,
+  "cardColor": "#6B3A5A",
+  "backColor": "#1E2B4A",
+  "grown": "Mount Elgon",
+  "altitude": "1,800m – 2,200m",
+  "varietal": "SL14, SL28",
+  "process": "Natural",
+  "producers": "Clarke Farm",
+  "roasteryNotes": "A second lot from Clarke Farm on Mount Elgon, this time processed naturally. The natural process adds cassia spice and amplifies the black cherry intensity. Side-by-side with N°273 (washed), it's a masterclass in how processing method transforms the same farm's fruit into completely different cups."
+}

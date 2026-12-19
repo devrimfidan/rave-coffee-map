@@ -1,0 +1,23 @@
+{
+  "num": 313,
+  "country": "Costa Rica",
+  "name": "Coope Dota",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Apple",
+    "Cocoa",
+    "Butter Candy"
+  ],
+  "region": "Americas",
+  "lat": 9.65,
+  "lng": -83.97,
+  "cardColor": "#5A4E8C",
+  "backColor": "#1E2B4A",
+  "grown": "Tarrazu",
+  "altitude": "1,500m – 1,900m",
+  "varietal": "Caturra",
+  "process": "Washed",
+  "producers": "Coope Dota cooperative",
+  "roasteryNotes": "Coope Dota is one of Costa Rica's oldest cooperatives, established in 1960. Their Tarrazu beans are processed at the co-op's own wet mill with exceptional precision. The apple note is characteristic of the region's clean, bright acidity."
+}

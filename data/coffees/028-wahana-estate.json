@@ -1,0 +1,23 @@
+{
+  "num": 293,
+  "country": "Indonesia",
+  "name": "Wahana Estate",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Cinnamon",
+    "Cocoa",
+    "Brown Sugar"
+  ],
+  "region": "Asia",
+  "lat": 2.28,
+  "lng": 98.88,
+  "cardColor": "#5A4E8C",
+  "backColor": "#1E2B4A",
+  "grown": "Lintong, North Sumatra",
+  "altitude": "1,300m – 1,500m",
+  "varietal": "Ateng",
+  "process": "Wet-hulled",
+  "producers": "Wahana Estate",
+  "roasteryNotes": "Wahana Estate in North Sumatra's Lintong region has become a benchmark for Indonesian specialty coffee. The wet-hulled process imparts the cinnamon warmth and heavy body; the estate's careful cherry selection ensures the cocoa and brown sugar sweetness stay clean and bright."
+}

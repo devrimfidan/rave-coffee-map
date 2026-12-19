@@ -1,0 +1,23 @@
+{
+  "num": 265,
+  "country": "Guatemala",
+  "name": "Nueva Era",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Blackberry",
+    "Hibiscus",
+    "Cocoa"
+  ],
+  "region": "Americas",
+  "lat": 14.46,
+  "lng": -90.44,
+  "cardColor": "#D4556A",
+  "backColor": "#1E2B4A",
+  "grown": "Fraijanes",
+  "altitude": "1,000m – 1,080m",
+  "varietal": "Catuai, Marsellesa, Pache, Sarchimor",
+  "process": "Natural",
+  "producers": "Jamie Sanchez & family",
+  "roasteryNotes": "Nueva Era processes both washed and natural coffees in Guatemala. This particular natural lot is grown in Finca Tololoche by Jamie Sanchez, his father and son. Because of the relatively low altitude, the drying times for natural coffees are only 10–12 days. The speed of drying creates a lower risk for producers in any over fermentation or spoiling. The result is a clean, sweet and fruity coffee that blends well with milk."
+}

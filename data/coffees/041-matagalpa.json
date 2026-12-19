@@ -1,0 +1,23 @@
+{
+  "num": 392,
+  "country": "Nicaragua",
+  "name": "Matagalpa",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Muscovado Sugar",
+    "Cocoa",
+    "Chestnut"
+  ],
+  "region": "Americas",
+  "lat": 12.92,
+  "lng": -85.92,
+  "cardColor": "#C2334A",
+  "backColor": "#1E2B4A",
+  "grown": "Matagalpa",
+  "altitude": "1,300m – 1,600m",
+  "varietal": "Various",
+  "process": "Washed",
+  "producers": "Smallholders",
+  "roasteryNotes": "Nicaragua has a turbulent history, but today it's making positive strides in social welfare and coffee production. Thanks to the vision of pioneering farmers and initiatives such as the Cup of Excellence and the Nicaraguan Specialty Coffee Association, the country is gaining recognition for the exceptional quality of its speciality coffees. Grown in the highlands of Matagalpa, this coffee is rich and bold, with notes of Muscovado sugar, cocoa and chestnut."
+}

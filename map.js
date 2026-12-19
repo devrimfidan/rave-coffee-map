@@ -25,52 +25,6 @@
   const menuToggle = document.getElementById('menu-toggle');
   const headerRight = document.getElementById('header-right');
 
-  // ── Coffee Farm Geographical Coordinates Lookup
-  const COFFEE_COORDS = {
-    1: [-8.90, 33.45],       // Tanzania: Mbili Twiga
-    2: [2.15, -75.90],       // Colombia: El Carmen
-    3: [21.50, -104.90],     // Mexico: Terruño Nayarita
-    4: [9.65, -83.97],       // Costa Rica: Coope Dota (Tarrazu)
-    5: [12.87, 74.84],       // India: Monsoon Malabar (Malabar Coast)
-    6: [5.88, 38.98],        // Ethiopia: Bookkisa (Guji Zone)
-    7: [1.15, 34.45],        // Uganda: Clarke Farm Washed (Mount Elgon)
-    8: [-5.96, -78.85],      // Peru: Elver Coronel (Cajamarca)
-    9: [14.46, -90.44],      // Guatemala: Nueva Era (Fraijanes)
-    10: [-8.95, 33.20],      // Tanzania: Korongo (Mbeya Region)
-    11: [-2.22, 29.14],      // Rwanda: Nyamsheke Hell's (Nyamasheke)
-    12: [6.75, 38.45],       // Ethiopia: Kebena (Sidama Zone)
-    13: [-0.50, 37.30],      // Kenya: Sasini (Kirinyaga)
-    14: [10.10, -84.38],     // Costa Rica: Hermosa Honey (West Valley)
-    15: [14.53, -90.93],     // Guatemala: Acatenango (Acatenango Valley)
-    16: [-9.93, -76.24],     // Peru: Churupampa (Huánuco)
-    17: [6.16, 38.20],       // Ethiopia: Simama (Yirgacheffe)
-    18: [4.69, 96.85],       // Indonesia: Permata Gayo (Aceh, Sumatra)
-    19: [12.92, -85.92],     // Nicaragua: Matagalpa
-    20: [1.15, 34.45],       // Uganda: Clarke Farm Natural (Mount Elgon - EXACT MATCH)
-    21: [4.87, -74.56],      // Colombia: Viani (Cundinamarca)
-    22: [-21.65, -46.40],    // Brazil: Sertãozinho Lot 548 (Minas Gerais)
-    23: [-1.35, 34.37],      // Tanzania: Tarime Natural (Tarime District)
-    24: [-21.65, -46.40],    // Brazil: Sertãozinho Lot 574 (Minas Gerais - EXACT MATCH)
-    25: [-21.80, -45.90],    // Brazil: Fazenda Campestre (Sul de Minas)
-    26: [-0.42, 36.95],      // Kenya: Asali AB (Nyeri)
-    27: [4.50, -75.70],      // Colombia: Racafé Crecer (Various regions)
-    28: [2.28, 98.88],       // Indonesia: Wahana Estate (Lintong, Sumatra)
-    29: [51.71195, -1.97025], // Blend: Espresso Blend (Rave HQ UK)
-    30: [51.71195, -1.97025], // Blend: Mocha Java Blend (Rave HQ - EXACT MATCH)
-    31: [51.71195, -1.97025], // Blend: The Italian Job (Rave HQ - EXACT MATCH)
-    32: [-2.48, 29.47],       // Rwanda: Gito (Nyamagabe)
-    33: [6.70, 38.50],        // Ethiopia: Ky Kebero (Sidama)
-    34: [2.95, -76.25],       // Colombia: Cencoic Tacueyo (Toribío, Northern Cauca)
-    35: [14.47, -90.94],      // Guatemala: Santa Elisa (San Pedro Yepocapa, Acatenango)
-    36: [11.80, 78.23],       // India: Cauvery Estate (Shevaroys, Tamil Nadu)
-    37: [13.83, -89.85],      // El Salvador: El Molino Honey (Concepción de Ataco, Ahuachapán)
-    38: [0.35, 30.00],        // Uganda: Bujuku (Rwenzori Mountains)
-    39: [14.15, -88.03],      // Honduras: Aprocomsa Honey (Marcala, La Paz)
-    40: [-6.02, 144.97],      // Papua New Guinea: Kongo (Simbu Province)
-    41: [12.92, -85.92],      // Nicaragua: Matagalpa N°392 (Matagalpa - EXACT MATCH)
-    42: [0.35, 30.00]         // Uganda: Bukonzo (Rwenzori Mountains - EXACT MATCH)
-  };
-
   // ── Continent Viewport Coordinates for Mobile Fly-To Transitions
   const CONTINENT_VIEWS = {
     "Africa": { center: [2.0, 30.0], zoom: 3.5 },
@@ -106,7 +60,7 @@
   function clusterByCoordinates(coffees) {
     const clusters = {};
     coffees.forEach(c => {
-      const coords = COFFEE_COORDS[c.id] || COFFEE_COORDS[29];
+      const coords = [c.lat, c.lng];
       const key = `${coords[0].toFixed(5)},${coords[1].toFixed(5)}`;
       if (!clusters[key]) {
         clusters[key] = { coords, coffees: [] };
@@ -478,7 +432,7 @@
       el.addEventListener('click', () => {
         const coffee = COFFEES.find(c => c.id === parseInt(el.dataset.id));
         if (coffee) {
-          const coords = COFFEE_COORDS[coffee.id] || COFFEE_COORDS[29];
+          const coords = [coffee.lat, coffee.lng];
           map.flyTo(coords, 5.5, { duration: 1.2 });
           
           // Open tasting card modal during flight for a highly dynamic interaction

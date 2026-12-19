@@ -1,0 +1,22 @@
+{
+  "num": 310,
+  "country": "Guatemala",
+  "name": "Acatenango",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "White Tea",
+    "Milk Chocolate"
+  ],
+  "region": "Americas",
+  "lat": 14.53,
+  "lng": -90.93,
+  "cardColor": "#5A8CC4",
+  "backColor": "#1E2B4A",
+  "grown": "Acatenango Valley",
+  "altitude": "1,600m – 2,000m",
+  "varietal": "Bourbon, Caturra",
+  "process": "Washed",
+  "producers": "Acatenango cooperative",
+  "roasteryNotes": "The Acatenango Valley sits in the shadow of one of Guatemala's most active volcanoes. The volcanic ash-enriched soils and consistent cloud cover create a microclimate that produces coffees of unusual delicacy — the white tea note is rare in a Guatemalan, a testament to the terroir."
+}

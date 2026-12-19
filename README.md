@@ -26,10 +26,21 @@ This project was built from scratch and progressively polished using standard, h
 
 ---
 
+## ➕ Adding a Coffee
+
+Each coffee is one JSON file in [`data/coffees/`](data/coffees/), named `NNN-coffee-name.json` (the next free number, then the name). Add a new file there and commit it: a GitHub Action checks it, rebuilds `coffees.js` and the table below, and redeploys the site. Never edit `coffees.js` or the table by hand.
+
+The field rules and an example file are in [`docs/claude-project-instructions.md`](docs/claude-project-instructions.md), which is also the instruction text for the Claude project that adds coffees from card photos.
+
+To build locally: `node scripts/build.mjs`
+
+---
+
 ## 📋 The Collection Table
 
 Below is the log of the coffees received and tracked so far on my journey:
 
+<!-- coffees:start -->
 | N° | Coffee | Country / Origin | Roast | Tastes Like |
 |---|---|---|---|---|
 | 2 | The Italian Job Blend | Blend (Rave HQ UK) | Dark | Heavy Cocoa, Roasted Nuts |
@@ -74,6 +85,7 @@ Below is the log of the coffees received and tracked so far on my journey:
 | 378 | Aprocomsa Honey | Honduras | Medium | Maple Syrup, Plum, Macadamia |
 | 381 | Bukonzo | Uganda | Medium | Apple, Blackcurrant, Dark Chocolate |
 | 392 | Matagalpa | Nicaragua | Dark | Muscovado Sugar, Cocoa, Chestnut |
+<!-- coffees:end -->
 
 ---
 

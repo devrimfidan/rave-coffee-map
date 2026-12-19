@@ -1,0 +1,23 @@
+{
+  "num": 370,
+  "country": "Guatemala",
+  "name": "Santa Elisa",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Milk Chocolate",
+    "Pear",
+    "Sugar Cane"
+  ],
+  "region": "Americas",
+  "lat": 14.47,
+  "lng": -90.94,
+  "cardColor": "#E0557A",
+  "backColor": "#1E2B4A",
+  "grown": "San Pedro Yepocapa, Acatenango",
+  "altitude": "1,200m – 1,700m",
+  "varietal": "Various",
+  "process": "Washed",
+  "producers": "Finca Santa Elisa Estate",
+  "roasteryNotes": "Grown in volcanic soils in Guatemala's Acatenango region, this coffee from Santa Elisa is a complete and well balanced classic. Roasted to highlight the natural sweetness, subtle fresh fruit notes and honeyed florals. During the sugar browning phase of roasting, this coffee develops a rich milk chocolate flavour that makes it a versatile and accessible brew!"
+}

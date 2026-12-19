@@ -1,0 +1,23 @@
+{
+  "num": 301,
+  "country": "Kenya",
+  "name": "Asali AB",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Treacle",
+    "Blackcurrant",
+    "Dark Spice"
+  ],
+  "region": "Africa",
+  "lat": -0.42,
+  "lng": 36.95,
+  "cardColor": "#6B3A5A",
+  "backColor": "#1E2B4A",
+  "grown": "Nyeri",
+  "altitude": "1,700m – 2,000m",
+  "varietal": "SL28, SL34, Ruiru 11",
+  "process": "Washed",
+  "producers": "Asali cooperative",
+  "roasteryNotes": "Asali means 'honey' in Swahili — though this AB-grade dark roast is anything but delicate. From Nyeri, one of Kenya's most prized districts, the SL varieties produce a treacle-thick body and a blackcurrant intensity that survives dark roasting with remarkable vitality."
+}

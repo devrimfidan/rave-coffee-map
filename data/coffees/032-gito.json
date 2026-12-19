@@ -1,0 +1,23 @@
+{
+  "num": 322,
+  "country": "Rwanda",
+  "name": "Gito",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Blackcurrant",
+    "Treacle",
+    "Bourbon"
+  ],
+  "region": "Africa",
+  "lat": -2.48,
+  "lng": 29.47,
+  "cardColor": "#4A7A6B",
+  "backColor": "#1E2B4A",
+  "grown": "Nyamagabe District",
+  "altitude": "1,800m – 2,100m",
+  "varietal": "Red Bourbon",
+  "process": "Washed",
+  "producers": "Gito washing station",
+  "roasteryNotes": "Gito washing station sits at over 1,800m in Rwanda's Southern Province, producing Red Bourbon coffees of exceptional depth. The 'Bourbon' in the tasting notes isn't the whiskey — it refers to the Bourbon variety itself, which has a distinctive warm, winey character when grown at altitude."
+}

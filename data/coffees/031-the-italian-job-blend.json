@@ -1,0 +1,22 @@
+{
+  "num": 2,
+  "country": "Blend",
+  "name": "The Italian Job Blend",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Heavy Cocoa",
+    "Roasted Nuts"
+  ],
+  "region": "Blend",
+  "lat": 51.71195,
+  "lng": -1.97025,
+  "cardColor": "#3A3A3A",
+  "backColor": "#1E2B4A",
+  "grown": "Brazil, Central America",
+  "altitude": "Various",
+  "varietal": "Various",
+  "process": "Various",
+  "producers": "Rave Coffee blend",
+  "roasteryNotes": "Named for the audacity of its roast level, The Italian Job is Rave's darkest offering — N°2 means it's almost as old as the roastery. Heavy cocoa and roasted nut notes dominate; this is the blend for those who want their espresso to hit like a freight train. Perfect with steamed milk."
+}

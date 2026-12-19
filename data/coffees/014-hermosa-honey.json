@@ -1,0 +1,23 @@
+{
+  "num": 318,
+  "country": "Costa Rica",
+  "name": "Hermosa Honey",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Brown Sugar",
+    "Apricot",
+    "Milk Chocolate"
+  ],
+  "region": "Americas",
+  "lat": 10.1,
+  "lng": -84.38,
+  "cardColor": "#E8C84A",
+  "backColor": "#1E2B4A",
+  "grown": "West Valley",
+  "altitude": "1,400m – 1,700m",
+  "varietal": "Caturra, Catuai",
+  "process": "Honey",
+  "producers": "Hermosa Farm",
+  "roasteryNotes": "Honey processing — where some of the fruit mucilage is left on the bean during drying — adds a distinctive sweetness and body that washed coffees lack. Hermosa Farm's honey lot from Costa Rica's West Valley is a textbook example: sweet, full-bodied, and deeply satisfying."
+}

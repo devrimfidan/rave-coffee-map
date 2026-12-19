@@ -1,0 +1,22 @@
+{
+  "num": 53,
+  "country": "India",
+  "name": "Monsoon Malabar",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Chocolate",
+    "Smoky"
+  ],
+  "region": "Asia",
+  "lat": 12.87,
+  "lng": 74.84,
+  "cardColor": "#3A6B3E",
+  "backColor": "#1E2B4A",
+  "grown": "Malabar Coast",
+  "altitude": "500m – 1,100m",
+  "varietal": "S795, Robusta blend",
+  "process": "Monsooned (natural)",
+  "producers": "Various estates",
+  "roasteryNotes": "Monsooning is a unique Indian processing method where green beans are exposed to monsoon winds for several months, swelling them and mellowing the acidity dramatically. The result is a heavy, earthy, almost spice-forward coffee that is unlike anything else in the world."
+}

@@ -1,0 +1,22 @@
+{
+  "num": 324,
+  "country": "Indonesia",
+  "name": "Permata Gayo",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Cocoa",
+    "Cinnamon"
+  ],
+  "region": "Asia",
+  "lat": 4.69,
+  "lng": 96.85,
+  "cardColor": "#8B4A6B",
+  "backColor": "#1E2B4A",
+  "grown": "Gayo Highlands, Aceh",
+  "altitude": "1,200m – 1,600m",
+  "varietal": "Ateng, Timtim",
+  "process": "Wet-hulled (Giling Basah)",
+  "producers": "Permata Gayo cooperative",
+  "roasteryNotes": "Indonesia's wet-hulling process (Giling Basah) gives Sumatran and Acehnese coffees their distinctive earthy, low-acid profile. Permata Gayo preserves the cinnamon spice and deep cocoa character of the Gayo Highlands — a classic dark roast for those who want weight and warmth."
+}

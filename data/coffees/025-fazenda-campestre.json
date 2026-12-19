@@ -1,0 +1,22 @@
+{
+  "num": 109,
+  "country": "Brazil",
+  "name": "Fazenda Campestre",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Molasses",
+    "Red Apple"
+  ],
+  "region": "Americas",
+  "lat": -21.8,
+  "lng": -45.9,
+  "cardColor": "#3A6B3E",
+  "backColor": "#1E2B4A",
+  "grown": "Sul de Minas",
+  "altitude": "900m – 1,100m",
+  "varietal": "Mundo Novo",
+  "process": "Natural",
+  "producers": "Fazenda Campestre",
+  "roasteryNotes": "Fazenda Campestre is one of Rave's longest-standing Brazilian partners — N°109 reveals that. A Mundo Novo natural from Sul de Minas, this coffee is classic Brazil: the molasses richness underpins everything, and the red apple brightness lifts what could otherwise be a heavy cup."
+}

@@ -1,0 +1,22 @@
+{
+  "num": 4,
+  "country": "Blend",
+  "name": "Espresso Blend",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Toffee",
+    "Spice"
+  ],
+  "region": "Blend",
+  "lat": 51.71195,
+  "lng": -1.97025,
+  "cardColor": "#E8A84A",
+  "backColor": "#1E2B4A",
+  "grown": "Brazil, Colombia, Ethiopia",
+  "altitude": "Various",
+  "varietal": "Various",
+  "process": "Various",
+  "producers": "Rave Coffee blend",
+  "roasteryNotes": "Rave's classic Espresso Blend — N°4 — is a carefully calibrated combination of Brazilian natural sweetness, Colombian body, and a touch of Ethiopian fruit. Roasted dark for espresso, it delivers consistent toffee sweetness and a warming spice in the finish. The blend that started it all."
+}

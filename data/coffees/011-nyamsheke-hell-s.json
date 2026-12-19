@@ -1,0 +1,23 @@
+{
+  "num": 354,
+  "country": "Rwanda",
+  "name": "Nyamsheke Hell's",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Blackberry",
+    "Apricot",
+    "Maple Syrup"
+  ],
+  "region": "Africa",
+  "lat": -2.22,
+  "lng": 29.14,
+  "cardColor": "#C44A3A",
+  "backColor": "#1E2B4A",
+  "grown": "Nyamasheke District",
+  "altitude": "1,700m – 2,000m",
+  "varietal": "Red Bourbon",
+  "process": "Washed",
+  "producers": "Hell's Gate washing station",
+  "roasteryNotes": "Rwanda's Red Bourbon is one of the world's great coffee varieties, producing cup profiles of extraordinary clarity and fruit definition. Hell's Gate washing station sits beside Lake Kivu in the Nyamasheke district — the altitude and lake humidity creating the distinctive sweetness."
+}

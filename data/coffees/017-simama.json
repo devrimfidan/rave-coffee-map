@@ -1,0 +1,22 @@
+{
+  "num": 337,
+  "country": "Ethiopia",
+  "name": "Simama",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Orange",
+    "Cocoa"
+  ],
+  "region": "Africa",
+  "lat": 6.16,
+  "lng": 38.2,
+  "cardColor": "#E8A84A",
+  "backColor": "#1E2B4A",
+  "grown": "Yirgacheffe",
+  "altitude": "1,750m – 2,200m",
+  "varietal": "Heirloom Ethiopian",
+  "process": "Washed",
+  "producers": "Simama Cooperative",
+  "roasteryNotes": "Simama means 'stand' in Swahili — a name chosen to represent the producers' pride in their coffee. From Yirgacheffe, Ethiopia's most celebrated coffee district, this washed lot is roasted at medium to balance the bright citrus acidity with a gentle cocoa finish."
+}

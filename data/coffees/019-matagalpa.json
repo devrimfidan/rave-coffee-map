@@ -1,0 +1,22 @@
+{
+  "num": 315,
+  "country": "Nicaragua",
+  "name": "Matagalpa",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Lemon",
+    "Toasted Almond"
+  ],
+  "region": "Americas",
+  "lat": 12.92,
+  "lng": -85.92,
+  "cardColor": "#4A6B8C",
+  "backColor": "#1E2B4A",
+  "grown": "Matagalpa",
+  "altitude": "1,000m – 1,400m",
+  "varietal": "Caturra, Catimor",
+  "process": "Washed",
+  "producers": "Matagalpa farmers",
+  "roasteryNotes": "Matagalpa is Nicaragua's coffee heartland, and this dark roast is a surprise — the lemon acidity survives the roasting process because of the high-altitude growing conditions. Paired with the toasted almond warmth, it's a dark roast that manages to feel both bold and bright."
+}

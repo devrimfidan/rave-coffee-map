@@ -1,0 +1,23 @@
+{
+  "num": 363,
+  "country": "Ethiopia",
+  "name": "Ky Kebero",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Chocolate",
+    "Baked Peach",
+    "Brown Sugar"
+  ],
+  "region": "Africa",
+  "lat": 6.7,
+  "lng": 38.5,
+  "cardColor": "#C89840",
+  "backColor": "#1E2B4A",
+  "grown": "Sidama",
+  "altitude": "1,900m – 2,100m",
+  "varietal": "Heirloom",
+  "process": "Washed",
+  "producers": "Smallholders",
+  "roasteryNotes": "This coffee is named after the Amharic word for Ethiopian wolf. This particular species is Africa's most endangered carnivore. But over 150 of the remaining animals roam the Bale Mountains just to the west of where this coffee is grown. Coffees from this region are renowned for their sweet chocolate, citrus and floral character. Roasting to a medium level has developed the sweetness and body of this coffee, making it a great espresso. A filter-style brew will bring out those floral notes and stone fruit flavour. *A donation to the Ethiopian Wolf Conservation Programme was made when we purchased this coffee."
+}

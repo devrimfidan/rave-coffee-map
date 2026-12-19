@@ -1,0 +1,23 @@
+{
+  "num": 381,
+  "country": "Uganda",
+  "name": "Bukonzo",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Apple",
+    "Blackcurrant",
+    "Dark Chocolate"
+  ],
+  "region": "Africa",
+  "lat": 0.35,
+  "lng": 30,
+  "cardColor": "#C39A5A",
+  "backColor": "#1E2B4A",
+  "grown": "Rwenzori Mountains",
+  "altitude": "1,800m – 2,000m",
+  "varietal": "SL14, SL28",
+  "process": "Washed",
+  "producers": "Numerous Smallholders",
+  "roasteryNotes": "Bukonzo Organic Farmers Co-operative Union was established in 2009 to help farmers in Uganda's Rwenzori Mountains get a better price for their coffee. The region has excellent conditions for growing Arabica, and Bukonzo has invested in dozens of local micro-washing stations, giving farmers the facilities to produce high-quality, fully washed coffees. This lot is clean and vibrant, with notes of apple, blackcurrant and dark chocolate."
+}

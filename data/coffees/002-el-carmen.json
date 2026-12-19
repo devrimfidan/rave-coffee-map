@@ -1,0 +1,22 @@
+{
+  "num": 50,
+  "country": "Colombia",
+  "name": "El Carmen",
+  "roast": 4,
+  "roastLabel": "Medium/Dark",
+  "flavours": [
+    "Caramel",
+    "Red Fruits"
+  ],
+  "region": "Americas",
+  "lat": 2.15,
+  "lng": -75.9,
+  "cardColor": "#E8C84A",
+  "backColor": "#1E2B4A",
+  "grown": "El Carmen",
+  "altitude": "1,700m – 2,000m",
+  "varietal": "Caturra, Castillo",
+  "process": "Washed",
+  "producers": "Various smallholders",
+  "roasteryNotes": "El Carmen sits in Huila, one of Colombia's most celebrated coffee regions. The combination of volcanic soils and high altitude creates a coffee with natural sweetness — caramel from the controlled medium-dark roast, red fruits from the terroir itself."
+}

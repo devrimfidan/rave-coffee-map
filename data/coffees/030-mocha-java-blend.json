@@ -1,0 +1,23 @@
+{
+  "num": 3,
+  "country": "Blend",
+  "name": "Mocha Java Blend",
+  "roast": 4,
+  "roastLabel": "Medium/Dark",
+  "flavours": [
+    "Chocolate",
+    "Earthy",
+    "Hazelnut"
+  ],
+  "region": "Blend",
+  "lat": 51.71195,
+  "lng": -1.97025,
+  "cardColor": "#6B5A3A",
+  "backColor": "#1E2B4A",
+  "grown": "Ethiopia (Mocha) + Indonesia (Java)",
+  "altitude": "Various",
+  "varietal": "Ethiopian Heirloom, Indonesian",
+  "process": "Washed + Wet-hulled",
+  "producers": "Rave Coffee blend",
+  "roasteryNotes": "The Mocha Java is one of the world's oldest coffee blends — combining the floral, fruity coffees of Ethiopia's ancient Mocha port tradition with the heavy, earthy coffees of Java, Indonesia. Rave's version at medium/dark roast brings chocolate, earthiness and hazelnut warmth in perfect balance."
+}

@@ -1,0 +1,22 @@
+{
+  "num": 291,
+  "country": "Tanzania",
+  "name": "Mbili Twiga",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Blackberry",
+    "Cocoa"
+  ],
+  "region": "Africa",
+  "lat": -8.9,
+  "lng": 33.45,
+  "cardColor": "#C4863A",
+  "backColor": "#1E2B4A",
+  "grown": "Mbili Twiga Estate",
+  "altitude": "1,500m – 1,800m",
+  "varietal": "Bourbon",
+  "process": "Washed",
+  "producers": "Twiga Estate",
+  "roasteryNotes": "A bold and structured dark roast from Tanzania's highlands. The Mbili Twiga estate produces beans with exceptional depth — the blackberry note comes from the high-altitude fermentation, while cocoa develops through careful dark roasting. A coffee that rewards patience."
+}

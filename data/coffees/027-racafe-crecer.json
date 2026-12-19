@@ -1,0 +1,23 @@
+{
+  "num": 304,
+  "country": "Colombia",
+  "name": "Racafé Crecer",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Black Cherry",
+    "Cola",
+    "Milk Chocolate"
+  ],
+  "region": "Americas",
+  "lat": 4.5,
+  "lng": -75.7,
+  "cardColor": "#8B4A6B",
+  "backColor": "#1E2B4A",
+  "grown": "Various Colombian regions",
+  "altitude": "1,600m – 2,000m",
+  "varietal": "Castillo, Caturra, Colombia",
+  "process": "Washed",
+  "producers": "Racafé Crecer programme",
+  "roasteryNotes": "Racafé Crecer is a social programme connecting Colombian smallholders to specialty buyers. The cola note here is a fascinating product of the dark roasting — a caramelisation of sugars that evokes exactly that. Black cherry and milk chocolate complete a profile built for a bold espresso."
+}

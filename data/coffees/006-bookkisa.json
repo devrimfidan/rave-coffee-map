@@ -1,0 +1,22 @@
+{
+  "num": 252,
+  "country": "Ethiopia",
+  "name": "Bookkisa",
+  "roast": 1,
+  "roastLabel": "Light/Medium",
+  "flavours": [
+    "Strawberry",
+    "Jasmine"
+  ],
+  "region": "Africa",
+  "lat": 5.88,
+  "lng": 38.98,
+  "cardColor": "#D4556A",
+  "backColor": "#1E2B4A",
+  "grown": "Guji Zone",
+  "altitude": "1,900m – 2,200m",
+  "varietal": "Heirloom Ethiopian",
+  "process": "Natural",
+  "producers": "Bookkisa washing station",
+  "roasteryNotes": "Bookkisa is a natural-processed coffee from the Guji highlands of Ethiopia — the birthplace of coffee itself. Roasted at light/medium to preserve the extraordinary floral and fruit notes inherent to Ethiopian heirloom varieties. The strawberry and jasmine are not added; they are the coffee."
+}

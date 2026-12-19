@@ -1,0 +1,22 @@
+{
+  "num": 273,
+  "country": "Uganda",
+  "name": "Clarke Farm",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Black Cherry",
+    "Dark Chocolate"
+  ],
+  "region": "Africa",
+  "lat": 1.15,
+  "lng": 34.45,
+  "cardColor": "#3A8C7A",
+  "backColor": "#1E2B4A",
+  "grown": "Mount Elgon",
+  "altitude": "1,800m – 2,200m",
+  "varietal": "SL14, SL28",
+  "process": "Washed",
+  "producers": "Clarke Farm",
+  "roasteryNotes": "Mount Elgon sits on the Uganda-Kenya border at elevations that produce exceptional coffee. Clarke Farm has invested heavily in processing infrastructure, creating a dark roast with the kind of intensity — black cherry, bitter chocolate — that espresso drinkers dream of."
+}

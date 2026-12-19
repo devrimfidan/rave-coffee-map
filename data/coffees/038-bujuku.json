@@ -1,0 +1,23 @@
+{
+  "num": 375,
+  "country": "Uganda",
+  "name": "Bujuku",
+  "roast": 5,
+  "roastLabel": "Dark",
+  "flavours": [
+    "Cranberry",
+    "Cinnamon",
+    "Dark Chocolate"
+  ],
+  "region": "Africa",
+  "lat": 0.35,
+  "lng": 30,
+  "cardColor": "#8C7A3A",
+  "backColor": "#1E2B4A",
+  "grown": "Rwenzori Mountains",
+  "altitude": "1,200m – 2,000m",
+  "varietal": "Nyasaland, SL14 & SL28",
+  "process": "Natural",
+  "producers": "Smallholder Farmers",
+  "roasteryNotes": "This coffee comes from smallholder farmers in Uganda's high-altitude Rwenzori Mountains, where fertile volcanic soils and abundant rainfall create ideal growing conditions. Naturally processed using the traditional DRUGAR method, it offers a rich body, bright fruit sweetness and a bold, expressive cup, with notes of dark chocolate, cranberry, and cinnamon."
+}

@@ -1,0 +1,22 @@
+{
+  "num": 294,
+  "country": "Mexico",
+  "name": "Terruño Nayarita",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Raspberry",
+    "Light Caramel"
+  ],
+  "region": "Americas",
+  "lat": 21.5,
+  "lng": -104.9,
+  "cardColor": "#8B4A6B",
+  "backColor": "#1E2B4A",
+  "grown": "Nayarit",
+  "altitude": "900m – 1,200m",
+  "varietal": "Typica, Bourbon",
+  "process": "Washed",
+  "producers": "Terruño Collective",
+  "roasteryNotes": "Nayarit is an emerging coffee region on Mexico's Pacific coast. This lot showcases the brightness possible at medium roast — the raspberry is delicate and floral, fading into a gentle caramel finish. A versatile coffee that works beautifully as filter."
+}

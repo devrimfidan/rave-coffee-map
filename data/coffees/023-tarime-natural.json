@@ -1,0 +1,23 @@
+{
+  "num": 343,
+  "country": "Tanzania",
+  "name": "Tarime Natural",
+  "roast": 4,
+  "roastLabel": "Medium/Dark",
+  "flavours": [
+    "Shortbread",
+    "Vanilla",
+    "Red Cherry Jam"
+  ],
+  "region": "Africa",
+  "lat": -1.35,
+  "lng": 34.37,
+  "cardColor": "#7A8C4A",
+  "backColor": "#1E2B4A",
+  "grown": "Tarime District",
+  "altitude": "1,500m – 1,750m",
+  "varietal": "Bourbon",
+  "process": "Natural",
+  "producers": "Tarime farmers",
+  "roasteryNotes": "Tarime District in northern Tanzania produces naturals with a distinctive jammy character — the red cherry jam note here comes from extended cherry fermentation under the African sun. Shortbread and vanilla add a biscuity sweetness that makes this a wonderful dessert coffee."
+}

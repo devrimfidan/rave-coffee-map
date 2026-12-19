@@ -1,0 +1,22 @@
+{
+  "num": 341,
+  "country": "Peru",
+  "name": "Churupampa",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Butter Candy",
+    "Molasses"
+  ],
+  "region": "Americas",
+  "lat": -9.93,
+  "lng": -76.24,
+  "cardColor": "#3A6B3E",
+  "backColor": "#1E2B4A",
+  "grown": "Huánuco",
+  "altitude": "1,700m – 1,950m",
+  "varietal": "Bourbon, Caturra",
+  "process": "Washed",
+  "producers": "Churupampa farmers",
+  "roasteryNotes": "Churupampa is a small community in Peru's Huánuco region, where smallholder farmers have organised around quality processing. The butter candy sweetness is a hallmark of well-grown Peruvian coffee, and the molasses gives depth that makes this excellent as a filter coffee."
+}

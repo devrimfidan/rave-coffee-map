@@ -1,0 +1,23 @@
+{
+  "num": 376,
+  "country": "El Salvador",
+  "name": "El Molino Honey",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Light Caramel",
+    "Apricot",
+    "Milk Chocolate"
+  ],
+  "region": "Americas",
+  "lat": 13.83,
+  "lng": -89.85,
+  "cardColor": "#9C3F62",
+  "backColor": "#1E2B4A",
+  "grown": "Concepción de Ataco, Ahuachapán",
+  "altitude": "1,350m – 1,700m",
+  "varietal": "Bourbon, HSF, Pacas, Caturra, Catuai",
+  "process": "Honey",
+  "producers": "Salaverría Family",
+  "roasteryNotes": "El Molino is a coffee farm in Concepción de Ataco, western El Salvador, a region known for producing exceptional coffee thanks to its high altitude, volcanic soil and cool climate. Managed by Tomas Mendoza, El Molino is now used primarily for drying coffee during the harvest, while processing takes place at Jasal's Las Cruces facility. Roasted to a medium level for our Discovery Subscription, this coffee offers a classic smooth and sweet flavour profile with notes of light caramel, apricot and smooth milk chocolate."
+}

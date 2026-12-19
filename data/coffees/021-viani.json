@@ -1,0 +1,22 @@
+{
+  "num": 321,
+  "country": "Colombia",
+  "name": "Viani",
+  "roast": 3,
+  "roastLabel": "Medium",
+  "flavours": [
+    "Date",
+    "Milk Chocolate"
+  ],
+  "region": "Americas",
+  "lat": 4.87,
+  "lng": -74.56,
+  "cardColor": "#5A4E8C",
+  "backColor": "#1E2B4A",
+  "grown": "Cundinamarca",
+  "altitude": "1,500m – 1,800m",
+  "varietal": "Bourbon, Caturra",
+  "process": "Washed",
+  "producers": "Viani producers",
+  "roasteryNotes": "Viani is a small municipality in Cundinamarca, historically known for its coffee but less celebrated than Huila or Nariño. This lot shows what Cundinamarca can do — date-like dried fruit sweetness and creamy milk chocolate, a gentle, smooth medium roast for everyday drinking."
+}
