@@ -53,7 +53,7 @@ Below is the log of the coffees received and tracked so far on my journey:
 | 252 | Bookkisa | Ethiopia | Light/Medium | Strawberry, Jasmine |
 | 263 | Korongo | Tanzania | Dark | Black Tea, Toffee |
 | 265 | Nueva Era | Guatemala | Medium | Blackberry, Hibiscus, Cocoa |
-| 273 | Clarke Farm Washed | Uganda | Dark | Black Cherry, Dark Chocolate |
+| 273 | Clarke Farm | Uganda | Dark | Black Cherry, Dark Chocolate |
 | 291 | Mbili Twiga | Tanzania | Dark | Blackberry, Cocoa |
 | 293 | Wahana Estate | Indonesia | Dark | Cinnamon, Cocoa, Brown Sugar |
 | 294 | Terruño Nayarita | Mexico | Medium | Raspberry, Light Caramel |
@@ -63,7 +63,7 @@ Below is the log of the coffees received and tracked so far on my journey:
 | 310 | Acatenango | Guatemala | Medium | White Tea, Milk Chocolate |
 | 313 | Coope Dota | Costa Rica | Medium | Apple, Cocoa, Butter Candy |
 | 315 | Matagalpa | Nicaragua | Dark | Lemon, Toasted Almond |
-| 316 | Clarke Farm Natural | Uganda | Dark | Cassia, Black Cherry, Dark Chocolate |
+| 316 | Clarke Farm | Uganda | Dark | Cassia, Black Cherry, Dark Chocolate |
 | 318 | Hermosa Honey | Costa Rica | Medium | Brown Sugar, Apricot, Milk Chocolate |
 | 319 | Sertãozinho Lot 574 | Brazil | Medium | Chai, Molasses |
 | 321 | Viani | Colombia | Medium | Date, Milk Chocolate |
