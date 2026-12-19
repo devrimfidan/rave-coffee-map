@@ -988,5 +988,29 @@ const COFFEES = [
     "process": "Washed",
     "producers": "Numerous Smallholders",
     "roasteryNotes": "Bukonzo Organic Farmers Co-operative Union was established in 2009 to help farmers in Uganda's Rwenzori Mountains get a better price for their coffee. The region has excellent conditions for growing Arabica, and Bukonzo has invested in dozens of local micro-washing stations, giving farmers the facilities to produce high-quality, fully washed coffees. This lot is clean and vibrant, with notes of apple, blackcurrant and dark chocolate."
+  },
+  {
+    "id": 43,
+    "num": 386,
+    "country": "Costa Rica",
+    "name": "Hermosa",
+    "roast": 3,
+    "roastLabel": "Medium",
+    "flavours": [
+      "Honey Cake",
+      "Milk Chocolate",
+      "Yellow Plum"
+    ],
+    "region": "Americas",
+    "lat": 9.65,
+    "lng": -83.97,
+    "cardColor": "#6A2E5E",
+    "backColor": "#1E2B4A",
+    "grown": "San José, Dota",
+    "altitude": "1,500m – 2,600m",
+    "varietal": "Caturra & Catuai",
+    "process": "Honey",
+    "producers": "1070 Smallholders",
+    "roasteryNotes": "This coffee is a long-standing favourite in the roastery! It's honey processed, which means the seed is dried with around 70% of the sticky mucilage left on, giving you the best traits of both washed and natural processing. In the cup, that brings heightened natural sweetness with cocoa and hints of yellow plum. A versatile coffee that's perfect for drinking all day."
   }
 ];
